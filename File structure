@@ -1,0 +1,15 @@
+.
+├── app/
+│   ├── page.tsx              # Main layout with sidebar and map
+│   └── components/
+│       ├── Map.tsx           # Map with Leaflet and drawing tools
+│       ├── Sidebar.tsx       # Polygon selector + rule editor
+│       └── TimelineSlider.tsx# Time selection for hourly data
+├── stores/
+│   └── usePolygonStore.ts    # Zustand store for managing polygons
+├── utils/
+│   └── fetchWeather.ts       # API logic to call Open-Meteo
+├── types/
+│   └── index.ts              # TypeScript interfaces
+└── styles/
+    └── globals.css
